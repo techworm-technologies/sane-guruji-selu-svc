@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: sane-guruji-selu-svc
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:3306/electroral_bonds
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+server:
+  servlet:
+    context-path: /sane-guruji-selu-svc
